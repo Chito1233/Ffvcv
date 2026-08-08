@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+<div class="background-effects">
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+  <div class="grid"></div>
+  <div class="scanner"></div>
+</div>
+
+<main class="app">
+
+  <section class="screen active" id="homeScreen">
+    <header class="status-bar">
+      <span>MAGNATA PREMIAÇÕES</span>
+
+      <span class="online">
+        <i></i>
+        
+      </span>
+    </header>
+
+    <div class="hero">
+      <div class="badge">ACESSO OFICIAL</div>
+
+      <div class="ball-icon">🎁</div>
+
+      <p class="eyebrow">RESGATE SUA CONTA AGORA MESMO</p>
+
+      <h1>
+        CLIQUE NO 
+        <span>LINK</span>
+      </h1>
+
+      <p class="typing" id="typingText"></p>
+
+      <p class="description">
+        DESBLOQUEIE SUA CONTA AGORA MESMO.
+      </p>
+
+      <button class="primary-button" id="startButton" type="button">
+        <span>INICIAR ACESSO</span>
+        <b>→</b>
+      </button>
+
+      <p class="notice">
+        A participação e possíveis recompensas são determinadas pelo magnata premiações.
+      </p>
+    </div>
+  </section>
+
+  <section class="screen center-screen" id="loadingScreen">
+    <div class="glass-card loading-card">
+      <div class="loader">
+        <div class="loader-ring"></div>
+        <span>🎁</span>
+      </div>
+
+      <p class="system-label">SISTEMA MAGNATA</p>
+
+      <h2 id="loadingTitle">Preparando acesso...</h2>
+
+      <p class="loading-description" id="loadingDescription">
+        Verificando o endereço do convite.
+      </p>
+
+      <div class="progress-area">
+        <div class="progress-header">
+          <span>PROGRESSO</span>
+          <span id="progressNumber">0%</span>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen center-screen" id="finalScreen">
+    <div class="glass-card final-card">
+      <div class="success-icon">✓</div>
+
+      <div class="success-badge">CONVITE PRONTO</div>
+
+      <h2 class="final-title">
+        ACESSO
+        <span>LIBERADO</span>
+      </h2>
+
+      <p class="final-description">
+        Toque no botão para abrir o desafio.
+      </p>
+
+      <a
+        class="invite-button"
+        href="https://www.tiktok.com/d/4/ZS9hSVxuxR8K6-jmO1H/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span>🎁 RESGATE SUA CONTA AGORA MESMO</span>
+        <b>→</b>
+      </a>
+
+      <a
+        class="profile-link"
+        href="https://vm.tiktok.com/ZS9hSVUvGhL3Y-UMoyQ/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Abrir meu perfil no TikTok
+      </a>
+
+      <button class="back-button" id="backButton" type="button">
+        ← VOLTAR AO INÍCIO
+      </button>
+    </div>
+  </section>
+
+</main>
+    <script src="./script.js"></script>
+</body>
+</html>
